@@ -1,0 +1,2 @@
+D:/Projects/FlutterApp/expense_tracker/Expense-Tracker/android/app/.cxx/Debug/2u61716c/armeabi-v7a/CMakeFiles/edit_cache.dir
+D:/Projects/FlutterApp/expense_tracker/Expense-Tracker/android/app/.cxx/Debug/2u61716c/armeabi-v7a/CMakeFiles/rebuild_cache.dir
